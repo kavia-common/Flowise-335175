@@ -1,120 +1,64 @@
-# editor
-.idea
-.vscode
 
-# dependencies
-**/node_modules
-**/package-lock.json
-!**/examples/package-lock.json
-**/yarn.lock
+# Python ignorables
+logs/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-## logs
-**/logs
-**/*.log
-
-## pnpm
-.pnpm-store/
-
-## build
-**/dist
-**/build
-
-## temp
-**/tmp
-**/temp
-
-## test
-**/coverage
-
-# misc
-.DS_Store
-
-## env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+venv/
 .env
+.env.*
 
-## turbo
-.turbo
+# Ignore all directories containing pyvenv.cfg
+**/pyvenv.cfg
+**/*/pyvenv.cfg
 
-## secrets
-**/*.key
-**/api.json
-
-## uploads
-**/uploads
-
-## compressed
-**/*.tgz
-
-## vscode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/*.code-snippets
-
-# Local History for Visual Studio Code
-.history/
-
-## other keys
-*.key
-*.keys
-*.priv
-*.rsa
-*.key.json
-
-## ssh keys
-*.ssh
-*.ssh-key
-.key-mrc
-
-## Certificate Authority
-*.ca
-
-## Certificate
-*.crt
-
-## Certificate Sign Request
-*.csr
-
-## Certificate
-*.der 
-
-## Key database file
-*.kdb
-
-## OSCP request data
-*.org
-
-## PKCS #12
-*.p12
-
-## PEM-encoded certificate data
-*.pem
-
-## Random number seed
-*.rnd
-
-## SSLeay data
-*.ssleay
-
-## S/MIME message
-*.smime
-*.vsix
-
-# =============================================================================
-# Proprietary paths (should never exist in OSS)
-# =============================================================================
-extensions/
-
-# Only allow apps/oss-app, ignore all other apps
-apps/*/
-!apps/oss-app/
-
-# Claude - session/user specific files
-.claude/plans/
-.claude/settings.local.json
+# Node.js ignorables
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnp/
+.pnp.js
+.env
+.env.test
+.cache/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.file_activity_report.json
+*.db
+core.*
+.core
+*.log
+post_process_status.lock
+core
